@@ -1,6 +1,7 @@
 {"locale":"es-ES","region":"","date":"2015-01-01","description":"Año Nuevo","type":"NF","notes":""}
 {"locale":"es-ES","region":"","date":"2015-01-06","description":"Epifanía del Señor","type":"NRF","notes":""}
 {"locale":"es-ES","region":"AN","date":"2015-02-28","description":"Día de Andalucía","type":"F","notes":""}
+{"locale":"es-ES","region":"IB","date":"2015-03-01","description":"Día de les Illes Balears","type":"F","notes":""}
 {"locale":"es-ES","region":"MC","date":"2015-03-19","description":"San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"MD","date":"2015-03-19","description":"San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"ML","date":"2015-03-19","description":"San José","type":"RF","notes":""}
@@ -39,7 +40,9 @@
 {"locale":"es-ES","region":"AR","date":"2015-04-23","description":"San Jorge / Día de Aragón","type":"RF","notes":""}
 {"locale":"es-ES","region":"","date":"2015-05-01","description":"Fiesta del Trabajo","type":"NF","notes":""}
 {"locale":"es-ES","region":"MD","date":"2015-05-02","description":"Fiesta de la Comunidad de Madrid","type":"F","notes":""}
+{"locale":"es-ES","region":"GA","date":"2015-05-17","description":"Día de las Letras Gallegas","type":"F","notes":""}
 {"locale":"es-ES","region":"CN","date":"2015-05-30","description":"Día de Canarias","type":"F","notes":""}
+{"locale":"es-ES","region":"CM","date":"2015-05-31","description":"Día de Castilla-La Mancha","type":"F","notes":""}
 {"locale":"es-ES","region":"CM","date":"2015-06-04","description":"Corpus Christi","type":"RV","notes":""}
 {"locale":"es-ES","region":"MD","date":"2015-06-04","description":"Corpus Christi","type":"RV","notes":""}
 {"locale":"es-ES","region":"RI","date":"2015-06-09","description":"Día de La Rioja","type":"F","notes":""}

@@ -23,6 +23,13 @@
     notes:
   holiday:
     locale: es-ES
+    region: IB
+    date: 2015-03-01
+    description: Día de les Illes Balears
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: MC
     date: 2015-03-19
     description: San José
@@ -289,9 +296,23 @@
     notes:
   holiday:
     locale: es-ES
+    region: GA
+    date: 2015-05-17
+    description: Día de las Letras Gallegas
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: CN
     date: 2015-05-30
     description: Día de Canarias
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: CM
+    date: 2015-05-31
+    description: Día de Castilla-La Mancha
     type: F
     notes:
   holiday:
