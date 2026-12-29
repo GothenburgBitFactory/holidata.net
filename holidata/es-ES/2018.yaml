@@ -25,7 +25,7 @@
     locale: es-ES
     region: IB
     date: 2018-03-01
-    description: Día de las Illes Balears
+    description: Día de les Illes Balears
     type: F
     notes:
   holiday:
@@ -265,6 +265,13 @@
     date: 2018-06-09
     description: Día de la Región de Murcia
     type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: CT
+    date: 2018-06-24
+    description: San Juan
+    type: RF
     notes:
   holiday:
     locale: es-ES

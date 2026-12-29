@@ -1,7 +1,7 @@
 {"locale":"es-ES","region":"","date":"2018-01-01","description":"Año Nuevo","type":"NF","notes":""}
 {"locale":"es-ES","region":"","date":"2018-01-06","description":"Epifanía del Señor","type":"NRF","notes":""}
 {"locale":"es-ES","region":"AN","date":"2018-02-28","description":"Día de Andalucía","type":"F","notes":""}
-{"locale":"es-ES","region":"IB","date":"2018-03-01","description":"Día de las Illes Balears","type":"F","notes":""}
+{"locale":"es-ES","region":"IB","date":"2018-03-01","description":"Día de les Illes Balears","type":"F","notes":""}
 {"locale":"es-ES","region":"MC","date":"2018-03-19","description":"San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"VC","date":"2018-03-19","description":"San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"AN","date":"2018-03-29","description":"Jueves Santo","type":"RV","notes":""}
@@ -36,6 +36,7 @@
 {"locale":"es-ES","region":"CM","date":"2018-05-31","description":"Día de Castilla-La Mancha","type":"F","notes":""}
 {"locale":"es-ES","region":"RI","date":"2018-06-09","description":"Día de La Rioja","type":"F","notes":""}
 {"locale":"es-ES","region":"MC","date":"2018-06-09","description":"Día de la Región de Murcia","type":"F","notes":""}
+{"locale":"es-ES","region":"CT","date":"2018-06-24","description":"San Juan","type":"RF","notes":""}
 {"locale":"es-ES","region":"GA","date":"2018-07-25","description":"Santiago Apóstol / Día Nacional de Galicia","type":"RF","notes":""}
 {"locale":"es-ES","region":"CB","date":"2018-07-28","description":"Día de las Instituciones de Cantabria","type":"F","notes":""}
 {"locale":"es-ES","region":"","date":"2018-08-15","description":"Asunción de la Virgen","type":"NRF","notes":""}

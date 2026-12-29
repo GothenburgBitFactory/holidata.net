@@ -28,7 +28,7 @@
     <locale>es-ES</locale>
     <region>IB</region>
     <date>2018-03-01</date>
-    <description>Día de las Illes Balears</description>
+    <description>Día de les Illes Balears</description>
     <type>F</type>
     <notes></notes>
   </holiday>
@@ -302,6 +302,14 @@
     <date>2018-06-09</date>
     <description>Día de la Región de Murcia</description>
     <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>CT</region>
+    <date>2018-06-24</date>
+    <description>San Juan</description>
+    <type>RF</type>
     <notes></notes>
   </holiday>
   <holiday>
