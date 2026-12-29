@@ -1,7 +1,7 @@
 {"locale":"es-ES","region":"","date":"2021-01-01","description":"Año Nuevo","type":"NF","notes":""}
 {"locale":"es-ES","region":"","date":"2021-01-06","description":"Epifanía del Señor","type":"NRF","notes":""}
 {"locale":"es-ES","region":"AN","date":"2021-03-01","description":"Día de Andalucía","type":"F","notes":""}
-{"locale":"es-ES","region":"IB","date":"2021-03-01","description":"Día de las Illes Balears","type":"F","notes":""}
+{"locale":"es-ES","region":"IB","date":"2021-03-01","description":"Día de les Illes Balears","type":"F","notes":""}
 {"locale":"es-ES","region":"ML","date":"2021-03-13","description":"Estatuto de Autonomía de la Ciudad de Melilla","type":"F","notes":""}
 {"locale":"es-ES","region":"EX","date":"2021-03-19","description":"San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"GA","date":"2021-03-19","description":"San José","type":"RF","notes":""}
@@ -40,6 +40,7 @@
 {"locale":"es-ES","region":"","date":"2021-05-01","description":"Fiesta del Trabajo","type":"NF","notes":""}
 {"locale":"es-ES","region":"MD","date":"2021-05-03","description":"Lunes siguiente al Día de la Comunidad de Madrid","type":"F","notes":""}
 {"locale":"es-ES","region":"GA","date":"2021-05-17","description":"Día de las Letras Gallegas","type":"F","notes":""}
+{"locale":"es-ES","region":"CN","date":"2021-05-30","description":"Día de Canarias","type":"F","notes":""}
 {"locale":"es-ES","region":"CM","date":"2021-05-31","description":"Día de Castilla-La Mancha","type":"F","notes":""}
 {"locale":"es-ES","region":"CM","date":"2021-06-03","description":"Corpus Christi","type":"RV","notes":""}
 {"locale":"es-ES","region":"RI","date":"2021-06-09","description":"Día de La Rioja","type":"F","notes":""}
@@ -48,6 +49,7 @@
 {"locale":"es-ES","region":"VC","date":"2021-06-24","description":"San Juan","type":"RF","notes":""}
 {"locale":"es-ES","region":"CE","date":"2021-07-20","description":"Fiesta del Sacrificio (Eidul Adha)","type":"RV","notes":""}
 {"locale":"es-ES","region":"ML","date":"2021-07-21","description":"Fiesta del Sacrificio (Aid El Kebir)","type":"RV","notes":""}
+{"locale":"es-ES","region":"GA","date":"2021-07-25","description":"Santiago Apóstol / Día Nacional de Galicia","type":"RF","notes":""}
 {"locale":"es-ES","region":"CB","date":"2021-07-28","description":"Día de las Instituciones de Cantabria","type":"F","notes":""}
 {"locale":"es-ES","region":"","date":"2021-08-15","description":"Asunción de la Virgen","type":"NRF","notes":""}
 {"locale":"es-ES","region":"AN","date":"2021-08-16","description":"Lunes siguiente a la Asunción de la Virgen","type":"RF","notes":""}

@@ -25,7 +25,7 @@
     locale: es-ES
     region: IB
     date: 2021-03-01
-    description: Día de las Illes Balears
+    description: Día de les Illes Balears
     type: F
     notes:
   holiday:
@@ -296,6 +296,13 @@
     notes:
   holiday:
     locale: es-ES
+    region: CN
+    date: 2021-05-30
+    description: Día de Canarias
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: CM
     date: 2021-05-31
     description: Día de Castilla-La Mancha
@@ -349,6 +356,13 @@
     date: 2021-07-21
     description: Fiesta del Sacrificio (Aid El Kebir)
     type: RV
+    notes:
+  holiday:
+    locale: es-ES
+    region: GA
+    date: 2021-07-25
+    description: Santiago Apóstol / Día Nacional de Galicia
+    type: RF
     notes:
   holiday:
     locale: es-ES

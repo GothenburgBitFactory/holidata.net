@@ -28,7 +28,7 @@
     <locale>es-ES</locale>
     <region>IB</region>
     <date>2021-03-01</date>
-    <description>Día de las Illes Balears</description>
+    <description>Día de les Illes Balears</description>
     <type>F</type>
     <notes></notes>
   </holiday>
@@ -338,6 +338,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>CN</region>
+    <date>2021-05-30</date>
+    <description>Día de Canarias</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>CM</region>
     <date>2021-05-31</date>
     <description>Día de Castilla-La Mancha</description>
@@ -398,6 +406,14 @@
     <date>2021-07-21</date>
     <description>Fiesta del Sacrificio (Aid El Kebir)</description>
     <type>RV</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>GA</region>
+    <date>2021-07-25</date>
+    <description>Santiago Apóstol / Día Nacional de Galicia</description>
+    <type>RF</type>
     <notes></notes>
   </holiday>
   <holiday>
