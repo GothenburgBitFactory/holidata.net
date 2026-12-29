@@ -26,6 +26,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>IB</region>
+    <date>2020-03-01</date>
+    <description>Día de les Illes Balears</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>ML</region>
     <date>2020-03-13</date>
     <description>Estatuto de Autonomía de la Ciudad de Melilla</description>
@@ -330,9 +338,25 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>GA</region>
+    <date>2020-05-17</date>
+    <description>Día de las Letras Gallegas</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>CN</region>
     <date>2020-05-30</date>
     <description>Día de Canarias</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>CM</region>
+    <date>2020-05-31</date>
+    <description>Día de Castilla-La Mancha</description>
     <type>F</type>
     <notes></notes>
   </holiday>
