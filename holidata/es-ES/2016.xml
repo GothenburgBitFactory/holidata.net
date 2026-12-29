@@ -28,7 +28,7 @@
     <locale>es-ES</locale>
     <region>IB</region>
     <date>2016-03-01</date>
-    <description>Día de las Illes Balears</description>
+    <description>Día de les Illes Balears</description>
     <type>F</type>
     <notes></notes>
   </holiday>
@@ -498,6 +498,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>CT</region>
+    <date>2016-09-11</date>
+    <description>Fiesta Nacional de Cataluña</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>ML</region>
     <date>2016-09-12</date>
     <description>Fiesta del Sacrificio (Aid El Kebir)</description>
@@ -525,6 +533,14 @@
     <region>PV</region>
     <date>2016-10-07</date>
     <description>80º aniversario del primer Gobierno Vasco</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>VC</region>
+    <date>2016-10-09</date>
+    <description>Día de la Comunitat Valenciana</description>
     <type>F</type>
     <notes></notes>
   </holiday>

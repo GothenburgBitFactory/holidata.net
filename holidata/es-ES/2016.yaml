@@ -25,7 +25,7 @@
     locale: es-ES
     region: IB
     date: 2016-03-01
-    description: Día de las Illes Balears
+    description: Día de les Illes Balears
     type: F
     notes:
   holiday:
@@ -436,6 +436,13 @@
     notes:
   holiday:
     locale: es-ES
+    region: CT
+    date: 2016-09-11
+    description: Fiesta Nacional de Cataluña
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: ML
     date: 2016-09-12
     description: Fiesta del Sacrificio (Aid El Kebir)
@@ -460,6 +467,13 @@
     region: PV
     date: 2016-10-07
     description: 80º aniversario del primer Gobierno Vasco
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: VC
+    date: 2016-10-09
+    description: Día de la Comunitat Valenciana
     type: F
     notes:
   holiday:
