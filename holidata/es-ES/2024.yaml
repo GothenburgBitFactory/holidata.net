@@ -32,7 +32,7 @@
     locale: es-ES
     region: IB
     date: 2024-03-01
-    description: Día de las Illes Balears
+    description: Día de les Illes Balears
     type: F
     notes:
   holiday:
@@ -296,6 +296,13 @@
     notes:
   holiday:
     locale: es-ES
+    region: MC
+    date: 2024-06-09
+    description: Día de la Región de Murcia
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: RI
     date: 2024-06-10
     description: Lunes siguiente al Día de La Rioja
@@ -366,6 +373,13 @@
     notes:
   holiday:
     locale: es-ES
+    region: CB
+    date: 2024-07-28
+    description: Día de las Instituciones de Cantabria
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: CE
     date: 2024-08-05
     description: Nuestra Señora de África
@@ -387,6 +401,13 @@
     notes:
   holiday:
     locale: es-ES
+    region: EX
+    date: 2024-09-08
+    description: Día de Extremadura
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: AS
     date: 2024-09-09
     description: Lunes siguiente al Día de Asturias
@@ -398,6 +419,13 @@
     date: 2024-09-11
     description: Fiesta Nacional de Cataluña
     type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: CB
+    date: 2024-09-15
+    description: La Bien Aparecida
+    type: RF
     notes:
   holiday:
     locale: es-ES

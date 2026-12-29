@@ -36,7 +36,7 @@
     <locale>es-ES</locale>
     <region>IB</region>
     <date>2024-03-01</date>
-    <description>Día de las Illes Balears</description>
+    <description>Día de les Illes Balears</description>
     <type>F</type>
     <notes></notes>
   </holiday>
@@ -338,6 +338,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>MC</region>
+    <date>2024-06-09</date>
+    <description>Día de la Región de Murcia</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>RI</region>
     <date>2024-06-10</date>
     <description>Lunes siguiente al Día de La Rioja</description>
@@ -418,6 +426,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>CB</region>
+    <date>2024-07-28</date>
+    <description>Día de las Instituciones de Cantabria</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>CE</region>
     <date>2024-08-05</date>
     <description>Nuestra Señora de África</description>
@@ -442,6 +458,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>EX</region>
+    <date>2024-09-08</date>
+    <description>Día de Extremadura</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>AS</region>
     <date>2024-09-09</date>
     <description>Lunes siguiente al Día de Asturias</description>
@@ -454,6 +478,14 @@
     <date>2024-09-11</date>
     <description>Fiesta Nacional de Cataluña</description>
     <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>CB</region>
+    <date>2024-09-15</date>
+    <description>La Bien Aparecida</description>
+    <type>RF</type>
     <notes></notes>
   </holiday>
   <holiday>
