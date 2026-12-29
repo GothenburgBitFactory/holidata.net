@@ -116,7 +116,7 @@
     <locale>es-ES</locale>
     <region>IB</region>
     <date>2019-03-01</date>
-    <description>Día de las Illes Balears</description>
+    <description>Día de les Illes Balears</description>
     <type>F</type>
     <notes></notes>
   </holiday>
@@ -498,6 +498,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>CB</region>
+    <date>2019-07-28</date>
+    <description>Día de las Instituciones de Cantabria</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>ML</region>
     <date>2019-08-12</date>
     <description>Fiesta del Sacrificio (Aid El Kebir)</description>
@@ -531,6 +539,22 @@
   <holiday>
     <locale>es-ES</locale>
     <region>AS</region>
+    <date>2019-09-08</date>
+    <description>Día de Asturias</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>EX</region>
+    <date>2019-09-08</date>
+    <description>Día de Extremadura</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>AS</region>
     <date>2019-09-09</date>
     <description>Lunes siguiente al Día de Asturias</description>
     <type>F</type>
@@ -550,6 +574,14 @@
     <date>2019-09-11</date>
     <description>Fiesta Nacional de Cataluña</description>
     <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>CB</region>
+    <date>2019-09-15</date>
+    <description>La Bien Aparecida</description>
+    <type>RF</type>
     <notes></notes>
   </holiday>
   <holiday>
