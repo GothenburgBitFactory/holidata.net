@@ -132,7 +132,7 @@
     <locale>es-ES</locale>
     <region>IB</region>
     <date>2013-03-01</date>
-    <description>Día de las Illes Balears</description>
+    <description>Día de les Illes Balears</description>
     <type>F</type>
     <notes></notes>
   </holiday>
@@ -450,6 +450,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>MC</region>
+    <date>2013-06-09</date>
+    <description>Día de la Región de Murcia</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>RI</region>
     <date>2013-06-10</date>
     <description>Día de La Rioja</description>
@@ -506,6 +514,14 @@
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>CB</region>
+    <date>2013-07-28</date>
+    <description>Día de las Instituciones de Cantabria</description>
+    <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region></region>
     <date>2013-08-15</date>
     <description>Asunción de la Virgen</description>
@@ -550,6 +566,14 @@
     <date>2013-09-11</date>
     <description>Fiesta Nacional de Cataluña</description>
     <type>F</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>CB</region>
+    <date>2013-09-15</date>
+    <description>La Bien Aparecida</description>
+    <type>RF</type>
     <notes></notes>
   </holiday>
   <holiday>
