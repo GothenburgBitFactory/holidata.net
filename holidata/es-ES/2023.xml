@@ -76,13 +76,29 @@
     <locale>es-ES</locale>
     <region>IB</region>
     <date>2023-03-01</date>
-    <description>Día de las Illes Balears</description>
+    <description>Día de les Illes Balears</description>
     <type>F</type>
     <notes></notes>
   </holiday>
   <holiday>
     <locale>es-ES</locale>
+    <region>MC</region>
+    <date>2023-03-19</date>
+    <description>San José</description>
+    <type>RF</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
     <region>MD</region>
+    <date>2023-03-19</date>
+    <description>San José</description>
+    <type>RF</type>
+    <notes></notes>
+  </holiday>
+  <holiday>
+    <locale>es-ES</locale>
+    <region>VC</region>
     <date>2023-03-19</date>
     <description>San José</description>
     <type>RF</type>
