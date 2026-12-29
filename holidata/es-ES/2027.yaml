@@ -17,9 +17,58 @@
   holiday:
     locale: es-ES
     region: AN
-    date: 2027-02-28
+    date: 2027-03-01
     description: Día de Andalucía
     type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: IB
+    date: 2027-03-01
+    description: Día de les Illes Balears
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: ML
+    date: 2027-03-10
+    description: Fiesta del Eid Fitr
+    type: RV
+    notes:
+  holiday:
+    locale: es-ES
+    region: GA
+    date: 2027-03-19
+    description: San José
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: MC
+    date: 2027-03-19
+    description: San José
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: MD
+    date: 2027-03-19
+    description: San José
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: NC
+    date: 2027-03-19
+    description: San José
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: VC
+    date: 2027-03-19
+    description: San José
+    type: RF
     notes:
   holiday:
     locale: es-ES
@@ -38,6 +87,13 @@
   holiday:
     locale: es-ES
     region: AS
+    date: 2027-03-25
+    description: Jueves Santo
+    type: RV
+    notes:
+  holiday:
+    locale: es-ES
+    region: CB
     date: 2027-03-25
     description: Jueves Santo
     type: RV
@@ -122,6 +178,13 @@
   holiday:
     locale: es-ES
     region: PV
+    date: 2027-03-25
+    description: Jueves Santo
+    type: RV
+    notes:
+  holiday:
+    locale: es-ES
+    region: RI
     date: 2027-03-25
     description: Jueves Santo
     type: RV
@@ -219,6 +282,27 @@
     notes:
   holiday:
     locale: es-ES
+    region: ML
+    date: 2027-05-17
+    description: Fiesta del Sacrificio (Aid Al Adha)
+    type: RV
+    notes:
+  holiday:
+    locale: es-ES
+    region: CE
+    date: 2027-05-17
+    description: Fiesta del Sacrificio (Eidul Adha)
+    type: RV
+    notes:
+  holiday:
+    locale: es-ES
+    region: CM
+    date: 2027-05-27
+    description: Corpus Christi
+    type: RV
+    notes:
+  holiday:
+    locale: es-ES
     region: CN
     date: 2027-05-30
     description: Día de Canarias
@@ -247,9 +331,30 @@
     notes:
   holiday:
     locale: es-ES
+    region: CT
+    date: 2027-06-24
+    description: San Juan
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
     region: GA
     date: 2027-07-25
     description: Santiago Apóstol / Día Nacional de Galicia
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: CB
+    date: 2027-07-28
+    description: Día de las Instituciones de Cantabria
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: CE
+    date: 2027-08-05
+    description: Nuestra Señora de África
     type: RF
     notes:
   holiday:
@@ -258,6 +363,48 @@
     date: 2027-08-15
     description: Asunción de la Virgen
     type: NRF
+    notes:
+  holiday:
+    locale: es-ES
+    region: AN
+    date: 2027-08-16
+    description: Lunes siguiente a la Asunción de la Virgen
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: AR
+    date: 2027-08-16
+    description: Lunes siguiente a la Asunción de la Virgen
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: AS
+    date: 2027-08-16
+    description: Lunes siguiente a la Asunción de la Virgen
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: CL
+    date: 2027-08-16
+    description: Lunes siguiente a la Asunción de la Virgen
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: CN
+    date: 2027-08-16
+    description: Lunes siguiente a la Asunción de la Virgen
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: MD
+    date: 2027-08-16
+    description: Lunes siguiente a la Asunción de la Virgen
+    type: RF
     notes:
   holiday:
     locale: es-ES
@@ -282,10 +429,31 @@
     notes:
   holiday:
     locale: es-ES
+    region: CB
+    date: 2027-09-15
+    description: La Bien Aparecida
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: PV
+    date: 2027-10-07
+    description: Aniversario del primer Gobierno Vasco
+    type: F
+    notes:
+  holiday:
+    locale: es-ES
     region: VC
     date: 2027-10-09
     description: Día de la Comunitat Valenciana
     type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: EX
+    date: 2027-10-11
+    description: Sustitución de la Asunción de la Virgen
+    type: RF
     notes:
   holiday:
     locale: es-ES
