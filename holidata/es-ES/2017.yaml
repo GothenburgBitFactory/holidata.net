@@ -67,8 +67,22 @@
     locale: es-ES
     region: IB
     date: 2017-03-01
-    description: Día de las Illes Balears
+    description: Día de les Illes Balears
     type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: MC
+    date: 2017-03-19
+    description: San José
+    type: RF
+    notes:
+  holiday:
+    locale: es-ES
+    region: VC
+    date: 2017-03-19
+    description: San José
+    type: RF
     notes:
   holiday:
     locale: es-ES

@@ -7,7 +7,9 @@
 {"locale":"es-ES","region":"ML","date":"2017-01-02","description":"Lunes siguiente al Año Nuevo","type":"F","notes":""}
 {"locale":"es-ES","region":"","date":"2017-01-06","description":"Epifanía del Señor","type":"NRF","notes":""}
 {"locale":"es-ES","region":"AN","date":"2017-02-28","description":"Día de Andalucía","type":"F","notes":""}
-{"locale":"es-ES","region":"IB","date":"2017-03-01","description":"Día de las Illes Balears","type":"F","notes":""}
+{"locale":"es-ES","region":"IB","date":"2017-03-01","description":"Día de les Illes Balears","type":"F","notes":""}
+{"locale":"es-ES","region":"MC","date":"2017-03-19","description":"San José","type":"RF","notes":""}
+{"locale":"es-ES","region":"VC","date":"2017-03-19","description":"San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"EX","date":"2017-03-20","description":"Lunes siguiente a San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"MD","date":"2017-03-20","description":"Lunes siguiente a San José","type":"RF","notes":""}
 {"locale":"es-ES","region":"AN","date":"2017-04-13","description":"Jueves Santo","type":"RV","notes":""}
