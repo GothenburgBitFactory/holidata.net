@@ -32,7 +32,7 @@
     locale: es-ES
     region: IB
     date: 2012-03-01
-    description: Día de las Illes Balears
+    description: Día de les Illes Balears
     type: F
     notes:
   holiday:
@@ -314,6 +314,13 @@
     date: 2012-06-09
     description: Día de la Región de Murcia
     type: F
+    notes:
+  holiday:
+    locale: es-ES
+    region: CT
+    date: 2012-06-24
+    description: San Juan
+    type: RF
     notes:
   holiday:
     locale: es-ES
